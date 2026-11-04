@@ -133,6 +133,13 @@
   .shots{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:20px}
   @media (max-width:700px){.shots{grid-template-columns:1fr}}
   .shot{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface-2)}
+  .shots.s-tool{margin:0 0 10px}
+  .shots.s-two{grid-template-columns:1fr 1fr}
+  @media (max-width:700px){.shots.s-two{grid-template-columns:1fr}}
+  .s-tool .shot{transition:border-color .15s ease,box-shadow .15s ease}
+  .s-tool .shot:hover{border-color:var(--accent);box-shadow:0 6px 20px rgba(31,79,216,.14)}
+  .s-tool .shot a{display:block}
+  .s-tool .shot img{display:block;width:100%;height:auto}
   .shot figcaption{padding:9px 12px;font-size:12.5px;font-weight:700;color:var(--muted);text-align:center}
   figure{margin:0}
   .banner{border:1px solid var(--border);border-radius:14px;overflow:hidden;margin:0 0 22px}
@@ -511,20 +518,26 @@
   <!-- AI 활용 업무 도구 -->
   <section id="tools">
     <h2>AI 활용 업무 도구</h2>
-    <p class="sub">업무하며 겪은 불편을 AI를 활용해 직접 도구로 만들어 해결한 사례입니다. <br class="hidden md:block">그중 두&nbsp;건은 사내 컨퍼런스에서 수상했습니다. <br class="hidden md:block">사내 대외비 자료라 내부 명칭과 수치는 일반화해 적었습니다.</p>
+    <p class="sub">업무하며 겪은 불편을 AI를 활용해 직접 도구로 만들어 해결한 사례입니다. <br class="hidden md:block">그중 두&nbsp;건은 사내 컨퍼런스에서 수상했습니다.</p>
 
     <div class="job">
       <div class="job-head">
         <h3>✨ 상품 공지 자동 생성기</h3>
         <span class="role">단독 기획&#8288;·제작 · 🥇 컨퍼런스 최우수작</span>
       </div>
-      <div class="shots2">
-        <a class="banner" href="img/notice-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/notice-tool-1.webp" alt="상품 공지 자동 생성기 화면 1. 기획서를 올리고 조건을 설정하는 단계" loading="lazy" decoding="async" width="1160" height="667">
-        </a>
-        <a class="banner" href="img/notice-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/notice-tool-2.webp" alt="상품 공지 자동 생성기 화면 2. 항목을 고르고 공지 소스를 만드는 단계" loading="lazy" decoding="async" width="1162" height="668">
-        </a>
+      <div class="shots s-tool s-two">
+        <figure class="shot">
+          <a href="img/notice-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/notice-tool-1.webp" alt="상품 공지 자동 생성기 화면 1. 기획서를 올리고 조건을 설정하는 단계" loading="lazy" decoding="async" width="1160" height="667">
+          </a>
+          <figcaption>기획서를 올리고 조건 설정</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/notice-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/notice-tool-2.webp" alt="상품 공지 자동 생성기 화면 2. 항목을 고르고 공지 소스를 만드는 단계" loading="lazy" decoding="async" width="1162" height="668">
+          </a>
+          <figcaption>항목을 골라 공지 소스 생성</figcaption>
+        </figure>
       </div>
       <p class="shotcap">이미지를 누르면 원본 크기로 열립니다.</p>
       <div class="blk">
@@ -551,13 +564,19 @@
         <h3>📊 이벤트 운영 자동화 도구</h3>
         <span class="role">단독 기획&#8288;·제작 · 🥈 컨퍼런스 우수작</span>
       </div>
-      <div class="shots2">
-        <a class="banner" href="img/event-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/event-tool-1.webp" alt="이벤트 운영 자동화 도구 분석기 화면. 지난 공지에서 뽑아낸 항목과 누적 표" loading="lazy" decoding="async" width="1650" height="847">
-        </a>
-        <a class="banner" href="img/event-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/event-tool-2.webp" alt="이벤트 운영 자동화 도구 기획기 화면. 주제 한 줄로 만들어진 초안과 미리보기" loading="lazy" decoding="async" width="1642" height="839">
-        </a>
+      <div class="shots s-tool s-two">
+        <figure class="shot">
+          <a href="img/event-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/event-tool-1.webp" alt="이벤트 운영 자동화 도구 분석기 화면. 지난 공지에서 뽑아낸 항목과 누적 표" loading="lazy" decoding="async" width="1650" height="847">
+          </a>
+          <figcaption>지난 공지 분석과 누적 표</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/event-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/event-tool-2.webp" alt="이벤트 운영 자동화 도구 기획기 화면. 주제 한 줄로 만들어진 초안과 미리보기" loading="lazy" decoding="async" width="1642" height="839">
+          </a>
+          <figcaption>주제 한&nbsp;줄로 만든 공지 초안</figcaption>
+        </figure>
       </div>
       <p class="shotcap">이미지를 누르면 원본 크기로 열립니다. 화면에 보이는 이벤트 내용은 예시입니다.</p>
       <div class="blk">
@@ -588,13 +607,19 @@
         <h3>🎮 로그 번역기</h3>
         <span class="role">단독 기획&#8288;·제작</span>
       </div>
-      <div class="shots2">
-        <a class="banner" href="img/log-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/log-tool-1.webp" alt="로그 번역기 화면 1. 아이템 리스트를 등록하고 원본 로그를 붙여넣는 단계" loading="lazy" decoding="async" width="1440" height="685">
-        </a>
-        <a class="banner" href="img/log-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
-          <img src="img/log-tool-2.webp" alt="로그 번역기 화면 2. 아이템 이름과 획득&#8288;·소진 수량이 정리된 결과 표" loading="lazy" decoding="async" width="1440" height="685">
-        </a>
+      <div class="shots s-tool s-two">
+        <figure class="shot">
+          <a href="img/log-tool-1.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/log-tool-1.webp" alt="로그 번역기 화면 1. 아이템 리스트를 등록하고 원본 로그를 붙여넣는 단계" loading="lazy" decoding="async" width="1440" height="685">
+          </a>
+          <figcaption>아이템 리스트 등록과 원본 로그 입력</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/log-tool-2.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/log-tool-2.webp" alt="로그 번역기 화면 2. 아이템 이름과 획득&#8288;·소진 수량이 정리된 결과 표" loading="lazy" decoding="async" width="1440" height="685">
+          </a>
+          <figcaption>아이템별 수량을 정리한 결과 표</figcaption>
+        </figure>
       </div>
       <p class="shotcap">이미지를 누르면 원본 크기로 열립니다. 화면에 보이는 로그와 아이템은 예시입니다.</p>
       <div class="blk">
@@ -612,6 +637,61 @@
           <li class="bal-t">대량 아이템 복구 때 30~50분 걸리던 수령 내역 확인을 10분 이내로 줄이는 것이 목표&#8288;(내부 예상치)</li>
           <li class="bal-m">로그 속 수량 값 3가지를 일일이 찾아 대조하던 작업과 TID 반복 조회를 툴이 대신하고, 등록되지 않은 아이템은 [미등록]으로 표시해 누락을 드러냄</li>
           <li>정리된 결과를 엑셀로 바로 내려받아, 드래그&#8288;·재입력 없이 CS 답변에 반영</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>🔔 링크 알람</h3>
+        <span class="role">단독 기획&#8288;·제작</span>
+      </div>
+      <div class="shots s-tool s-two">
+        <figure class="shot">
+          <a href="img/link-alarm-toast.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/link-alarm-toast.webp" alt="알람 시각에 뜬 화면 팝업과 윈도우 알림. 작업 5분 전 정기점검 공지 게시 알림과 링크 열기 버튼" loading="lazy" decoding="async" width="1160" height="830">
+          </a>
+          <figcaption>알람 시각에 뜬 윈도우 알림</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/link-alarm-notices.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/link-alarm-notices.webp" alt="공지 리스트 화면. 국내·글로벌 공지 일정표에서 읽어 온 공지가 날짜별로 정리되고 공지마다 알람 받기 버튼이 있음" loading="lazy" decoding="async" width="1428" height="1020">
+          </a>
+          <figcaption>공지 일정표와 연동한 공지 리스트</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/link-alarm-group.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/link-alarm-group.webp" alt="팀 단체방에 오전 10시에 올라온 봇 메시지. 등록 예정 공지 요약과 커뮤니티 동향 취합 리포트" loading="lazy" decoding="async" width="791" height="565">
+          </a>
+          <figcaption>매일 10:00 단체방 공지 요약&#8288;·동향</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/link-alarm-command.webp" target="_blank" rel="noopener" title="새 탭에서 원본 크기로 보기">
+            <img src="img/link-alarm-command.webp" alt="단체방에서 봇에게 진행현황 명령어를 보내자 오늘 공지를 상태별로 정리해 답한 화면" loading="lazy" decoding="async" width="787" height="562">
+          </a>
+          <figcaption>봇 명령어 !진행현황 답장</figcaption>
+        </figure>
+      </div>
+      <p class="shotcap">이미지를 누르면 원본 크기로 열립니다.</p>
+      <div class="blk">
+        <h4>프로젝트 요약</h4>
+        <ul>
+          <li class="bal-m">국내&#8288;·글로벌 공지 일정표를 읽어 공지 등록 시각에 알림을 띄우고, 누르면 등록할 링크를 바로 여는 사내용 웹&nbsp;도구를 n8n과 연동해 단독 기획&#8288;·제작</li>
+          <li class="bal-t">공지마다 다른 등록 시각을 기억에 기대고, 일정표 두&nbsp;곳을 오가며 확인하고, 바뀐 시각을 뒤늦게 알던 문제를 푸는 데 초점</li>
+          <li class="bal-m">n8n이 일정표를 10분마다 다시 읽어 시각이 바뀌면 알람도 따라 바꾸고, 등록 완료된 공지는 알람을 자동으로 꺼 직접 챙길 일을 없앰</li>
+          <li class="bal-m">알림은 윈도우 알림&#8288;·사내 메신저 중 골라 받고, 매일 오전 10시 팀 단체방에 그날 등록할 공지 요약을 올림</li>
+          <li class="bal-m">n8n으로 국내&#8288;·글로벌 커뮤니티 동향 리포트도 직접 만들어 같은 시각 단체방에 보내, 아침에 공지 일정과 유저 반응을 한&nbsp;번에 확인</li>
+          <li class="bal-t">단체방에서 봇에게 명령어로 오늘 공지&#8288;·미등록 공지&#8288;·진행 현황을 물을 수 있게 하고, 알람을 만들거나 지우는 명령은 두지 않아 읽기 전용으로 제한</li>
+          <li class="bal-m">외부에서 운영 서버로 들어오는 길이 막혀 있어, 서버가 몇 초마다 명령을 가져가는 방식으로 바꿔 서버를 밖으로 열지 않고 해결</li>
+        </ul>
+      </div>
+      <div class="blk win">
+        <h4>🏆 핵심 성과</h4>
+        <ul>
+          <li class="bal-t">만들 기능과 만들지 않을 기능을 문서로 먼저 정하고 Claude Code로 5주 만에 개발, 개발 중 내린 판단 28건은 이유와 함께 기록</li>
+          <li class="bal-m">보안&#8288;·코드&#8288;·비밀정보 검사 4종과 자동 시험 76개를 모두 통과해야만 서버에 올라가도록 설정해, 문제 있는 코드가 실제 운영에 반영되지 않게 함</li>
+          <li class="bal-m">사내 로그인과 허용 명단으로 팀원만 쓰게 하고, 개인정보는 저장하지 않으며 키는 저장소에 올리지 않음</li>
+          <li class="bal-t">일정표 확인&#8288;·시각 기억&#8288;·변경 확인을 도구가 대신해 1인 하루 약&nbsp;50분을 줄이는 것이 목표&#8288;(업무별 1회 소요를 가정한 내부 예상치)</li>
         </ul>
       </div>
     </div>
