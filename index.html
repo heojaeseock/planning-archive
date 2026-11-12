@@ -92,10 +92,10 @@
   .career-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px}
   .career-head h2{margin:0;font-size:18px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
   /* 경력 영역과 개인 작업 영역을 나누는 구분선과 제목 */
-  .zone{margin:48px 0 0;padding-top:34px;border-top:1px solid var(--border-2)}
+  .zone{margin:40px 0 0;padding-top:30px;border-top:1px solid var(--border-2)}
   .zone h2{margin:0 0 4px;font-size:18px;font-weight:800;letter-spacing:-.02em}
   .zone p{margin:0;font-size:13.5px;color:var(--faint)}
-  .zone + .picks{margin-top:18px}
+  .zone + .picks{margin-top:22px}
   .career-more{font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none}
   .career-more:hover{text-decoration:underline}
   .career a{color:inherit;text-decoration:none}
@@ -114,18 +114,20 @@
   .box ul li:last-child{margin-bottom:0}
 
   /* 사내 도구 */
-  .c-sub{margin:22px 0 10px;font-size:14px;font-weight:700;color:var(--muted)}
-  .c-tools{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .c-tool{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:12px;
-    overflow:hidden;background:var(--surface);transition:.15s}
-  .c-tool:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(16,24,40,.07)}
-  .c-tool img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;object-position:top left;display:block;
-    border-bottom:1px solid var(--border);background:var(--surface-2)}
-  .c-tool-b{display:flex;flex-direction:column;gap:3px;padding:12px 14px 13px}
-  .c-tool-b b{font-size:14px;font-weight:800;letter-spacing:-.02em}
-  .c-tool-b span{font-size:12.5px;color:var(--muted);line-height:1.5}
-
-  @media (max-width:860px){.c-tools{grid-template-columns:1fr}}
+  .c-sub{margin:30px 0 12px;font-size:14px;font-weight:700;color:var(--muted)}
+  /* 썸네일 없이 대표 프로젝트 카드와 같은 글자 카드로 둔다. 화면 캡처는 경력기술서에서 본다 */
+  .c-tools{display:grid;grid-template-columns:1fr;gap:10px}
+  @media (min-width:641px) and (max-width:1019px){.c-tools{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:1020px){.c-tools{grid-template-columns:repeat(4,1fr)}}
+  .c-tool{display:flex;border:1px solid var(--border);border-radius:12px;
+    background:var(--surface);color:inherit;text-decoration:none;transition:.15s}
+  .c-tool:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .c-tool-b{display:flex;flex-direction:column;gap:6px;padding:14px 13px 13px}
+  .c-tool-b b{font-size:13.5px;font-weight:700;letter-spacing:-.015em;line-height:1.4;word-break:keep-all}
+  .c-tool-b span{font-size:12.5px;color:var(--muted);line-height:1.55;text-wrap:balance;word-break:keep-all}
+  /* 맨 위 꼬리표: 대표 프로젝트 꼬리표와 같은 모양, 색 없이 회색으로 업무 분야만 */
+  .c-tool-b .c-tool-k{align-self:flex-start;font-size:12px;font-weight:700;line-height:1.5;padding:3px 7px;
+    border-radius:5px;color:var(--muted);background:var(--surface-2)}
 
   /* 전체 작업 기록 (접기·펼치기) */
   .archive{margin:0}  /* 위쪽 header 아래 여백(34px)만 남겨 대표 프로젝트와 붙여 보이게 */
@@ -298,20 +300,16 @@
       <p class="c-sub">AI로 직접 만든 사내 도구</p>
       <div class="c-tools">
         <a class="c-tool" href="career/index.html#tools">
-          <img src="career/img/notice-tool-1.webp" alt="상품 공지 자동 생성기 화면" loading="lazy" decoding="async" width="1160" height="667">
-          <span class="c-tool-b"><b>상품 공지 자동 생성기</b><span>기획서를 포럼 공지 소스로 원클릭 변환</span></span>
+          <span class="c-tool-b"><span class="c-tool-k">공지</span><b>상품 공지 자동 생성기</b><span>기획서를 포럼 공지 소스로 원클릭 변환</span></span>
         </a>
         <a class="c-tool" href="career/index.html#tools">
-          <img src="career/img/event-tool-1.webp" alt="이벤트 운영 자동화 도구 화면" loading="lazy" decoding="async" width="1650" height="847">
-          <span class="c-tool-b"><b>이벤트 운영 자동화 도구</b><span>이벤트 분석&#8288;·기획부터 당첨자 취합&#8288;·공지까지 한&nbsp;곳에서</span></span>
+          <span class="c-tool-b"><span class="c-tool-k">이벤트</span><b>이벤트 운영 자동화 도구</b><span>이벤트 분석&#8288;·기획부터 당첨자 취합&#8288;·공지까지 한&nbsp;곳에서</span></span>
         </a>
         <a class="c-tool" href="career/index.html#tools">
-          <img src="career/img/log-tool-1.webp" alt="로그 번역기 화면" loading="lazy" decoding="async" width="1440" height="685">
-          <span class="c-tool-b"><b>로그 번역기</b><span>아이템 코드를 이름으로 바꿔 CS 로그 확인 단축</span></span>
+          <span class="c-tool-b"><span class="c-tool-k">CS</span><b>로그 번역기</b><span>아이템 코드를 이름으로 바꿔 CS 로그 확인 단축</span></span>
         </a>
         <a class="c-tool" href="career/index.html#tools">
-          <img src="career/img/link-alarm-notices.webp" alt="링크 알람 공지 리스트 화면" loading="lazy" decoding="async" width="1428" height="1020">
-          <span class="c-tool-b"><b>링크 알람</b><span>공지 등록 시각에 알리고 링크를 바로 여는 도구</span></span>
+          <span class="c-tool-b"><span class="c-tool-k">일정</span><b>링크 알람</b><span>공지 등록 시각에 알리고 링크를 바로 여는 도구</span></span>
         </a>
       </div>
     </section>
