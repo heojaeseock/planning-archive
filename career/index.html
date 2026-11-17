@@ -248,7 +248,7 @@
     <div class="cols">
       <div class="box">
         <h3>경력</h3>
-        <p class="period" id="tenure">총&nbsp;1년 11개월</p>
+        <p class="period" id="tenure">1년 11개월</p>
         <p class="org">아이지에스 (IGS)</p>
         <p class="orgsub">2024.12 ~ 현재 · 넷마블 계열사</p>
         <ul>
@@ -585,7 +585,7 @@
           <li class="bal-t">포럼 이벤트의 분석&#8288;·기획&#8288;·당첨자 공지부터 인게임 이벤트 공지까지, 이벤트 운영 전 과정을 한&nbsp;곳에서 처리하는 사내용 웹&nbsp;도구를 단독 제작</li>
           <li class="bal-m">포럼 이벤트: 지난 공지 분석, 주제 한&nbsp;줄로 공지 초안 작성, 당첨자 대조&#8288;·발표 공지까지 처리</li>
           <li class="bal-m">인게임 이벤트: 기획서를 읽어 공지까지 작성하고, 기획서가 없는 프로젝트도 지난 공지를 바탕으로 새 공지를 생성</li>
-          <li class="bal-m">AI를 직접 연동하고 즐겨찾기 버튼 하나로 보던 화면을 불러와 복사&#8288;·붙여넣기 4단계를 없애고, 쌓인 과거 이벤트를 함께 실어 운영 톤에 맞는 초안이 나오도록 설계</li>
+          <li style="text-wrap:balance">AI를 직접 연동하고 즐겨찾기 버튼 하나로 보던 화면을 불러와 <span style="white-space:nowrap">복사&#8288;·붙여넣기 4단계를</span> 없애고, 쌓인 과거 이벤트를 함께 실어 운영&nbsp;톤에 맞는 초안이 나오도록 설계</li>
           <li class="bal-m">게시 전 자동 검사 10종&#8288;(요일&#8288;·날짜 순서 대조, 미승인 보상 교정, 빈칸&#8288;·오타&#8288;·중복 검출)&#8288;을 붙여 공지 사고를 차단</li>
           <li>색상&#8288;·배너&#8288;·말머리&#8288;·조판을 공지 소스에서 직접 읽는 구조로 만들어, 코드를 고치지 않고 다른 게임을 추가할&nbsp;수 있게 설계</li>
           <li class="bal-m">AX 리드 활동으로 SNS 이벤트 기획&#8288;·취합까지 범위를 확장</li>
@@ -728,11 +728,11 @@
   var el = document.getElementById("tenure");
   if (!el) return;
   var now = new Date();
-  // 입사한 달(2024.12)까지 포함해 센다
-  var m = (now.getFullYear() - 2024) * 12 + (now.getMonth() + 1 - 12) + 1;
+  // 입사한 달(2024.12)부터 지난 달 수를 센다
+  var m = (now.getFullYear() - 2024) * 12 + (now.getMonth() + 1 - 12);
   if (m < 1) return;
   var y = Math.floor(m / 12), r = m % 12;
-  el.textContent = "총 " + (y ? y + "년" : "") + (y && r ? " " : "") + (r ? r + "개월" : "");
+  el.textContent = (y ? y + "년" : "") + (y && r ? " " : "") + (r ? r + "개월" : "");
 })();
 </script>
 
