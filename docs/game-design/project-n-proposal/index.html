@@ -186,8 +186,8 @@ html { scroll-behavior: smooth; }
               <p class="text-xs font-black tracking-[0.12em] text-slate-500 mb-4">세&nbsp;가지를 하나의 고리로 묶음</p>
               <div class="grid md:grid-cols-3 gap-3">
                 <div class="rounded-xl border border-slate-200 p-4">
-                  <p class="text-sm font-black text-slate-900 mb-1.5 bal">이탈 방어 — 미리 잡는다.</p>
-                  <p class="text-xs text-slate-500 leading-relaxed bal">떠날 낌새를 데이터로 먼저 잡아 손을 씁니다.</p>
+                  <p class="text-sm font-black text-slate-900 mb-1.5 bal">이탈 방어 — 원인을 찾아 막는다.</p>
+                  <p class="text-xs text-slate-500 leading-relaxed bal">이탈 원인을 데이터로 찾아 구조로 막습니다.</p>
                 </div>
                 <div class="rounded-xl border border-slate-200 p-4">
                   <p class="text-sm font-black text-slate-900 mb-1.5 bal">밸런스 검증 — 사고를 줄인다.</p>
@@ -212,7 +212,7 @@ html { scroll-behavior: smooth; }
                 <div class="w-10 h-10 rounded-2xl bg-surface-dark text-white flex items-center justify-center font-bold text-xl shadow-lg shadow-gray-300">1</div>
                 <h2 class="text-2xl md:text-3xl font-extrabold text-surface-dark">유저 이탈 방어 시스템</h2>
             </div>
-            <p class="text-brand-ink text-sm font-bold mb-6 ml-14 animate-pulse-soft">👇 아래 버튼을 클릭하여 유저의 문제점과 해결책을 비교해 보세요.</p>
+            <p class="text-brand-ink text-sm font-bold mb-6 ml-14 animate-pulse-soft">👇 아래 버튼을 클릭하여 이탈 원인과 해결책을 비교해 보세요.</p>
             
             <div class="bg-surface-card rounded-3xl shadow-game-card border-4 border-white p-3 md:p-6">
                 <!-- Mobile-style Pill Toggle -->
@@ -232,9 +232,9 @@ html { scroll-behavior: smooth; }
                     </div>
                     <!-- Chart Area -->
                     <div class="bg-white rounded-2xl p-4 shadow-sm h-full flex flex-col justify-center">
-                        <h3 id="chart-title-1" class="text-center font-bold text-sm text-gray-500 mb-4">웹툰 RPG 이탈 원인</h3>
+                        <h3 id="chart-title-1" class="text-center font-bold text-sm text-gray-500 mb-4">수집형 RPG 이탈 원인</h3>
                         <div class="chart-container">
-                            <canvas id="chart-s1" role="img" aria-label="웹툰 RPG 이탈 원인 구성 차트. 버튼으로 원인 비중과 대응 솔루션 두 화면을 전환"></canvas>
+                            <canvas id="chart-s1" role="img" aria-label="수집형 RPG 이탈 원인 구성 차트. 버튼으로 원인 비중과 대응 솔루션 두 화면을 전환"></canvas>
                         </div>
                         <p id="chart-source-1" class="text-center text-xs text-gray-500 mt-4 bal">* 참고: 라이브 운영 경험을 대입해 가정한 예상 지표이며, 실측값이 아닙니다.</p>
                     </div>
@@ -442,7 +442,7 @@ html { scroll-behavior: smooth; }
                         <li class="bal-m">&bull; <strong class="text-surface-dark">3단계 진입:</strong> 수정 배포 완료 &amp; 보상안 승인 <span class="text-gray-500">(목표 24시간&nbsp;내)</span></li>
                     </ul>
                     <p class="text-xs text-gray-600 leading-relaxed mt-3 max-w-[46em]">
-                    조건 미충족&nbsp;시에는 <strong class="text-surface-dark">&lsquo;확인 중&rsquo; 상태를 알리는&nbsp;것 자체가 1단계</strong>가 됩니다. <br class="hidden md:block">
+                    조건 미충족&nbsp;시에는 <strong class="text-surface-dark">&lsquo;확인 중&rsquo; 상태를 알리는&nbsp;것 자체가 1차 안내</strong>가 됩니다. <br class="hidden md:block">
                     <strong>‘현재 로그를 분석&nbsp;중입니다’</strong>&#8288;라는 안내를 1차 방어로 두는&nbsp;것이 여기에 맞습니다.
                 </p>
                 </div>
@@ -586,7 +586,7 @@ html { scroll-behavior: smooth; }
                 <h3 class="text-2xl font-black text-surface-dark mb-4 leading-tight">조건부 서식 검증 및 최종 스탯 조정</h3>
                 <p class="text-gray-600 font-medium leading-relaxed max-w-[46em]">
                     허용 오차 범위 내로 수치를 정밀 교정합니다. <br class="hidden md:block">
-                    <strong><span class="text-brand-500">굵은 선(최종 조정안)</span></strong>처럼 기존 평균을 소폭 상회하여 <br class="hidden md:block">신규 캐릭터의 매력은 살리되, <br class="hidden md:block">
+                    <strong><span class="text-brand-500">굵은 선(최종 조정안)</span></strong>처럼 평균 총합을 소폭 상회하여 <br class="hidden md:block">신규 캐릭터의 매력은 살리되, <br class="hidden md:block">
                     전체 게임 생태계를 유지하는 선으로 개발팀에 전달합니다.
                 </p>
             `
@@ -642,7 +642,7 @@ html { scroll-behavior: smooth; }
                     <div class="bg-white p-5 rounded-2xl shadow-sm flex items-start gap-4">
                         <span class="bg-orange-50 text-orange-600 px-3 py-1.5 rounded-lg text-sm font-black shrink-0">소통</span>
                         <p class="text-gray-600 leading-relaxed text-sm max-w-[46em]">
-                    "DPS가 15% 누락되었습니다" (단순 결함 보고, 설득력 부족) → <br class="hidden md:block"><strong class="text-orange-600">"스킬 누락 오류로 인해 핵심 과금 유저층의 환불 요구가 폭증하고 있습니다. <br class="hidden md:block">
+                    "DPS가 15% 감소했습니다" (단순 결함 보고, 설득력 부족) → <br class="hidden md:block"><strong class="text-orange-600">"스킬 누락 오류로 인해 핵심 과금 유저층의 환불 요구가 폭증하고 있습니다. <br class="hidden md:block">
                     당장의 일매출 타격 방어를 위해 최고 긴급도로 수정이 필요합니다."</strong> (매출 기반 설득)
                 </p>
                     </div>

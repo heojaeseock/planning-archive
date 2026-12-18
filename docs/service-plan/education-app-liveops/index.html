@@ -156,11 +156,11 @@ html { scroll-behavior: smooth; }
             <div class="grid grid-cols-3 border-y border-slate-200 divide-x divide-slate-200 bg-slate-50">
               <div class="px-3 py-5 md:py-6 text-center">
                 <p class="text-xs font-bold text-slate-500 mb-2 bal">몰리는 시점</p>
-                <p class="text-lg md:text-2xl font-black text-slate-900 tracking-tight">수능 종료 직후 17시</p>
+                <p class="text-lg md:text-2xl font-black text-slate-900 tracking-tight">가채점 오픈&nbsp;17시</p>
                 <p class="text-xs text-slate-500 mt-1 bal">가채점 기능</p>
               </div>
               <div class="px-3 py-5 md:py-6 text-center">
-                <p class="text-xs font-bold text-slate-500 mb-2 bal">평소 서버 이용률</p>
+                <p class="text-xs font-bold text-slate-500 mb-2 bal">평시 최고 이용률</p>
                 <p class="text-lg md:text-2xl font-black text-slate-900 tracking-tight">25%</p>
                 <p class="text-xs text-slate-500 mt-1 bal">시뮬레이션: 평시 최고치&nbsp;20, 임계치&nbsp;80</p>
               </div>
@@ -196,7 +196,7 @@ html { scroll-behavior: smooth; }
         <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-6">서비스 특성</h2>
         <p class="text-slate-600 leading-relaxed mb-4 max-w-[46em]">
                     인터넷 강의와 교재를 판매하는 앱은 트래픽이 연중 특정 일자에 집중됩니다. <br class="hidden md:block">
-                    대표적으로 수능 종료 직후인 17시에 가채점 기능으로 동시 접속이 몰립니다. <br class="hidden md:block">
+                    대표적으로 수능 당일 가채점이 열리는 17시에 동시 접속이 몰립니다. <br class="hidden md:block">
                     이&nbsp;피크 구간의 트래픽을 어떻게 방어할지, <br class="hidden md:block">그리고 강의&#8288;·교재 데이터 검수와 앱 리뷰 처리를 어떻게 자동화할지 다룹니다.
                 </p>
     </section>
@@ -539,7 +539,7 @@ html { scroll-behavior: smooth; }
                     폭주 시점을 정확히 아는데 감지를 기다릴 이유가 없습니다.
                 </p>
             <p class="text-sm md:text-base text-slate-300 leading-relaxed mb-5 max-w-[46em]">
-                    17시 구간의 감소율이 21.1%&#8288;에 그친&nbsp;것도 전환이 그때 시작됐기 때문입니다. <br class="hidden md:block">
+                    17시 구간의 감소율이 21.1%&#8288;에 그친&nbsp;것도 전환이 그때 시작된 탓일 겁니다. <br class="hidden md:block">
                     <strong class="text-white">17시 오픈 30분 전에 경량 모드로 미리 전환</strong>해 두면 가장 위험한 17시 구간부터 25%&#8288;가 적용됩니다. <br class="hidden md:block">
                     95가 아니라 처음부터 71 수준으로 들어가므로 용량선에 훨씬 여유가 생깁니다.
                 </p>
@@ -585,7 +585,7 @@ html { scroll-behavior: smooth; }
                             <td class="p-3 font-black text-slate-800">사용성</td>
                             <td class="p-3 text-xs text-slate-600">결제 버튼이 키보드에 가려짐</td>
                             <td class="p-3 text-center font-bold text-amber-700">보통</td>
-                            <td class="p-3 text-center text-xs text-slate-600">사용성 · 프론트엔드</td>
+                            <td class="p-3 text-center text-xs text-slate-600">프론트엔드</td>
                         </tr>
                     </tbody>
                 </table>
@@ -862,7 +862,7 @@ html { scroll-behavior: smooth; }
                 },
                 {
                     title: "[사용성] 결제 CTA 버튼이 OS 키보드 영역에 가려짐",
-                    pri: "보통", team: "사용성 · 프론트엔드",
+                    pri: "보통", team: "프론트엔드",
                     steps: ["장바구니 -> 결제 페이지 진입", "배송지 입력 필드 터치하여 가상 키보드 활성화", "하단 '결제하기' 버튼이 키보드 뒤로 숨겨짐"],
                     sol: "결제 폼 영역을 KeyboardAvoidingView로 감싸고, bottom inset 값을 동적 계산하여 버튼 위치 상향 고정."
                 }

@@ -18,7 +18,7 @@
 |---|---|---|
 | [경제 밸런스 기획 (Project OQ)](docs/game-design/project-oq-economy-balance/index.html) | 사업·서비스 기획 | 플레이 시간의 현금 가치를 계산해 확정 성장 경로를 설계 |
 | [서든어택 랭크전 시스템 기획](docs/game-design/suddenattack-rank-system/index.html) | 사업·서비스 기획 | 이탈 원인 분석 후 리플레이·POTG·맵 밴 등 5종 시스템 설계 |
-| [서든어택 매크로 시스템 개선](docs/game-design/suddenattack-macro-improvement/index.html) | 사업·서비스 기획 | 도배·낚시 브리핑을 막는 사용 제한과 조작 편의성 개선안 |
+| [서든어택 매크로 시스템 개선](docs/game-design/suddenattack-macro-improvement/index.html) | 사업·서비스 기획 | 도배·낚시 브리핑을 막는 전달 제한과 조작 편의성 개선안 |
 | [궁수의 전설 역기획 및 개선 제안](docs/game-design/archer-legend-reverse-design/index.html) | 사업·서비스 기획 | 성장 곡선과 과금 구조를 역으로 분석해 신규 시스템 3종을 제안 |
 | [서머너즈 워 신규 콘텐츠 기획](docs/game-design/summoners-war-content/index.html) | 사업·서비스 기획 | 비주류 몬스터가 공략 열쇠가 되는 PvE 던전 룰셋 설계 |
 | [카발 RED 보상 콘텐츠 기획](docs/game-design/cabal-red-reward-content/index.html) | 사업·서비스 기획 | 잉여 장비가 가치를 잃지 않도록 소모처를 만드는 순환 설계 |

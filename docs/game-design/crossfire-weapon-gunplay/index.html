@@ -187,12 +187,12 @@ html { scroll-behavior: smooth; }
           <div class="px-3 py-5 md:py-6 text-center">
             <p class="text-xs font-bold text-slate-500 mb-2 bal">초탄 구간, 좌우 흔들림 ÷ 위로 솟음</p>
             <p class="text-lg md:text-2xl font-black text-slate-900 tracking-tight">0.40</p>
-            <p class="text-xs text-slate-500 mt-1 bal">위로만 오르니 내리면 됩니다.</p>
+            <p class="text-xs text-slate-500 mt-1 bal">위가 우세하니 내리면 됩니다.</p>
           </div>
           <div class="px-3 py-5 md:py-6 text-center">
             <p class="text-xs font-bold text-slate-500 mb-2 bal">반동 제어 구간</p>
             <p class="text-lg md:text-2xl font-black text-slate-900 tracking-tight">0.34</p>
-            <p class="text-xs text-slate-500 mt-1 bal">여전히 위로만 오릅니다.</p>
+            <p class="text-xs text-slate-500 mt-1 bal">여전히 위가 우세합니다.</p>
           </div>
           <div class="px-3 py-5 md:py-6 text-center">
             <p class="text-xs font-bold text-slate-500 mb-2 bal">분산&#8288;·난사 구간</p>
@@ -212,7 +212,7 @@ html { scroll-behavior: smooth; }
               <p class="text-xs text-slate-500 leading-relaxed bal" style="text-wrap:wrap">두&nbsp;성격을 한&nbsp;총에 담으면&nbsp;둘&nbsp;다를 대체해 버려 <br class="hidden md:block">나눠 둔&nbsp;축이 무의미해집니다.</p>
             </div>
             <div class="rounded-xl border border-slate-200 p-4">
-              <p class="text-sm font-black text-slate-900 mb-1.5 bal">차트가 결론을 뒤집던&nbsp;것도 찾음</p>
+              <p class="text-sm font-black text-slate-900 mb-1.5 bal">차트 우열이 뒤집히는&nbsp;것도 찾음</p>
               <p class="text-xs text-slate-500 leading-relaxed bal">02장 ‘설계 방향 비교’ 차트의 다섯&nbsp;축&nbsp;중 난이도만 높을수록 불리한 축이라, 그대로 더하면 AK-47이 25 앞서지만 난이도를 뒤집어 더하면 M4A1이 오히려 105 앞섭니다.</p>
             </div>
           </div>
@@ -268,7 +268,7 @@ html { scroll-behavior: smooth; }
     <section id="trinity" class="py-12 px-6 bg-slate-50 border-y border-slate-200">
         <div class="max-w-6xl mx-auto">
             <div class="mb-16 text-center">
-                <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-4 tracking-tight italic">02. 쏘는 맛을 구성하는 다섯 가지 변수</h2>
+                <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-4 tracking-tight italic">02. 쏘는 맛을 구성하는 변수</h2>
                 <p class="text-slate-600 max-w-2xl mx-auto">기획자가 다루는 수치적 변수와 유저가 느끼는 감각적 요소의 결합입니다.</p>
             </div>
 
@@ -339,7 +339,7 @@ html { scroll-behavior: smooth; }
                         <div>
                             <span class="block text-xs font-black mb-1">구간 1</span>
                             <span class="text-xl italic">초탄/점사 (1~3발)</span>
-                            <span class="block text-sm font-normal mt-2 opacity-80 italic">정확도 100%. 유저의 반응 속도와 초동 에임 실력을 검증합니다.</span>
+                            <span class="block text-sm font-normal mt-2 opacity-80 italic">정확도 최고. 유저의 반응 속도와 초동 에임 실력을 검증합니다.</span>
                         </div>
                     </button>
                     <button onclick="updateRecoil(1)" id="btn1" class="recoil-btn w-full p-8 text-left bg-slate-800 text-slate-400 font-bold transition-all hover:bg-slate-700 rounded-2xl border border-slate-700 flex items-center justify-between group">
@@ -361,7 +361,7 @@ html { scroll-behavior: smooth; }
                     <div class="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(circle_at_center,_#ff4655_0%,_transparent_70%)]"></div>
                     <h3 class="text-xs font-black text-slate-400 tracking-wide mb-12 text-center italic">탄착 반응 비교</h3>
                     <div class="chart-container w-full relative z-10">
-                        <canvas id="recoilCanvas" role="img" aria-label="분산형 차트. 사격 구간별 탄착점 분포. 초반, 중반, 후반 세 구간의 좌우 흔들림과 상승 폭 비교"></canvas>
+                        <canvas id="recoilCanvas" role="img" aria-label="분산형 차트. 사격 구간별 탄착점 분포. 초탄, 반동 제어, 분산·난사 세 구간의 좌우 흔들림과 상승 폭 비교"></canvas>
                     </div>
                 </div>
             </div>

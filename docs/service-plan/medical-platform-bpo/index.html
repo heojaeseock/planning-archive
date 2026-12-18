@@ -269,7 +269,7 @@
                         <h3 class="font-bold text-gray-900 flex items-center gap-2 mb-2">
                             <span class="text-xl">📈</span> 리뷰 데이터 폭증
                         </h3>
-                        <p class="text-gray-600 text-sm ml-7">글로벌 진출로 인해 검수해야 할&nbsp;데이터가 기하급수적으로 늘어납니다.</p>
+                        <p class="text-gray-600 text-sm ml-7">플랫폼이 커지면 검수해야 할&nbsp;데이터가 기하급수적으로 늘어납니다.</p>
                     </div>
                     <div class="p-5 bg-red-50 rounded-xl border border-red-100">
                         <h3 class="font-bold text-red-800 flex items-center gap-2 mb-2">
@@ -319,7 +319,7 @@
                             <ul class="mt-2 space-y-1 text-sm text-brand-800">
                                 <li>• 중복 아이피 및&nbsp;비정상 계정 매칭</li>
                                 <li>• 브로커 의심 금칙어 자동 탐지</li>
-                                <li>• 단기간 별점 몰림 패턴 감지</li>
+                                <li>• 단기간 후기 급증 패턴 감지</li>
                             </ul>
                         </div>
                     </div>
@@ -545,7 +545,7 @@
     <section class="py-12 bg-white border-t border-gray-100 fade-in-section">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10 text-center md:text-left">
-                <span class="text-brand-600 font-bold tracking-wider text-sm mb-2 block">05. 이미 맞게 잡힌 부분</span>
+                <span class="text-brand-600 font-bold tracking-wider text-sm mb-2 block">05. 건당 시간 다시 보기</span>
                 <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">30시간으로 줄어든&nbsp;것이 어디서 나온 값인지</h2>
             </div>
 
@@ -601,7 +601,7 @@
                 <div class="card p-6">
                     <p class="text-xs font-black tracking-wide text-brand-600 mb-2">급증 감지 임계치</p>
                     <p class="font-black text-gray-900 mb-3 bal">정상적으로 300%&#8288;를 넘는 구간이 있습니다.</p>
-                    <p class="text-sm text-gray-600 leading-relaxed bal">리뷰량이 분기마다 80~150%&#8288;씩 느는 국면이라 평시를 <br class="hidden md:block">최근 7일 이동 평균으로 잡은 것이 맞습니다. 다만 신규 입점이나 성수기에 노출을 늦추면 <br class="hidden md:block"><strong>손해는 브로커가 아니라 환자와 병원이 봅니다.</strong> 입점 직후와 캠페인 기간은 예외로 둡니다.</p>
+                    <p class="text-sm text-gray-600 leading-relaxed bal">리뷰량이 분기마다 80~150%&#8288;씩 느는 국면이라 평시를 <br class="hidden md:block">최근 7일 이동 평균으로 잡았습니다. 다만 신규 입점이나 성수기에 노출을 늦추면 <br class="hidden md:block"><strong>손해는 브로커가 아니라 환자와 병원이 봅니다.</strong> 입점 직후와 캠페인 기간은 예외로 둡니다.</p>
                 </div>
             </div>
         </div>
@@ -825,7 +825,7 @@
                     tooltip: {
                         callbacks: {
                             label: function(context) { return context.parsed.x + '시간'; },
-                            afterLabel: function(context) { return context.dataIndex === 1 ? ' (효율 개선)' : ''; }
+                            afterLabel: function(context) { return context.dataIndex === 1 ? ' (검수 대상 2,000건)' : ''; }
                         }
                     }
                 },
