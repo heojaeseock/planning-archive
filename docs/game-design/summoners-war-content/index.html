@@ -271,15 +271,15 @@
         <div class="mb-12">
             <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-6">2. 신규 던전 룰셋 제안</h2>
             <p class="text-base text-slate-600">
-                    보스 혼돈의 군주는 상시 피해 면역 상태로 등장합니다. <br class="hidden md:block">
-                    아래 3가지 상태 이상을 <span class="emphasis-blue">동시에</span> 부여해야만 면역이 해제됩니다.
+                    보스 혼돈의 군주는 받는 피해가 0이 되는 무적 상태로 등장합니다. <br class="hidden md:block">
+                    아래 3가지 상태 이상을 <span class="emphasis-blue">동시에</span> 부여해야만 무적이 풀립니다.
                 </p>
         </div>
 
         <div class="boss-container text-center mb-12">
             <div id="boss-visual" class="w-44 h-44 md:w-56 md:h-56 mx-auto rounded-full bg-slate-800 border-8 border-slate-700 flex flex-col items-center justify-center mb-16 shadow-2xl transition-all duration-500">
                 <div id="boss-emoji" class="text-7xl mb-2">🛡️</div>
-                <div id="boss-status" class="text-white text-xs font-black tracking-wide">면역</div>
+                <div id="boss-status" class="text-white text-xs font-black tracking-wide">무적</div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
@@ -404,7 +404,7 @@
         <div class="mt-6 p-6 bg-slate-900 rounded-2xl text-white">
             <p class="text-blue-400 font-black text-xs tracking-wide mb-3">환급 설계에 대한 검토</p>
             <p class="text-sm leading-relaxed max-w-[46em]">
-                    부분&nbsp;환급은 실험 비용을 낮추지만, 환급률이 높으면 육성 재화의 소모처가 줄어듭니다.<br><strong>로테이션에서 빠진 유닛에만</strong> 적용하면&nbsp;둘&nbsp;다&nbsp;잡힙니다.
+                    부분&nbsp;환급은 실험 비용을 낮추지만, 환급률이 높으면 육성 재화의 소모처가 줄어듭니다.<br><strong>로테이션에서 빠진 유닛에만</strong> 적용하면, 새 조합을 시험하는 부담은 덜면서 육성 재화를 쓸&nbsp;곳도 지킬&nbsp;수 있습니다.
                 </p>
         </div>
     </section>
@@ -413,7 +413,7 @@
     <section class="section-card">
         <h2 class="text-2xl md:text-3xl font-black text-slate-900 mb-2">5. 성공 판정 기준</h2>
         <p class="text-slate-500 text-base mb-8 leading-relaxed">
-                    1장의 사용 분포에 기준을 붙이면 적용&nbsp;뒤 성패를 데이터로 가릴&nbsp;수 있습니다.
+                    1번 항목의 사용 분포에 기준을 붙이면 적용&nbsp;뒤 성패를 데이터로 가릴&nbsp;수 있습니다.
                 </p>
 
         <div>
@@ -532,11 +532,11 @@
         </div>
 
         <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-6 md:p-8">
-            <p class="text-xs font-black tracking-wide text-amber-600 mb-4">편성&nbsp;칸이 몇&nbsp;개인지가 함정의 크기를 결정합니다.</p>
+            <p class="text-xs font-black tracking-wide text-amber-600 mb-4">편성&nbsp;칸이 적을수록 조건용 칸이 대부분을 차지해, 고를&nbsp;수 있는 칸이 줄어듭니다.</p>
             <p class="text-sm md:text-base text-slate-700 leading-relaxed mb-5 max-w-[46em]">
                     조건 슬롯이 세&nbsp;칸이므로 던전 편성이 네&nbsp;칸이면 75%, 다섯 칸이면 60%&#8288;가 <strong>입장 전에 확정</strong>됩니다. <br class="hidden md:block">자유&nbsp;칸이 한&nbsp;칸뿐이면 고민할 여지가 없습니다.
                 </p>
-            <p class="text-sm md:text-base text-slate-700 leading-relaxed max-w-[46em] bal" style="max-width:50em;text-wrap:wrap">1장 차트&#8288;(가상 데이터)&#8288;의 비주류 사용률 18%&#8288;가 다섯&nbsp;칸 던전 편성 기준으로는 계산상 최대 60%&#8288;까지 오릅니다. <br class="hidden md:block">다만 세&nbsp;칸이 모두 비주류로 찰&nbsp;때의 값이고, <strong>각&nbsp;슬롯의 최적해가 이미 쓰이던 상위권 유닛이면 18%&#8288;에서 움직이지 않습니다.</strong></p>
+            <p class="text-sm md:text-base text-slate-700 leading-relaxed max-w-[46em] bal" style="max-width:50em;text-wrap:wrap">1번 항목의 차트&#8288;(가상 데이터)&#8288;의 비주류 사용률 18%&#8288;가 다섯&nbsp;칸 던전 편성 기준으로는 계산상 최대 60%&#8288;까지 오릅니다. <br class="hidden md:block">다만 세&nbsp;칸이 모두 비주류로 찰&nbsp;때의 값이고, <strong>각&nbsp;슬롯의 최적해가 이미 쓰이던 상위권 유닛이면 18%&#8288;에서 움직이지 않습니다.</strong></p>
         </div>
     </section>
 
@@ -663,14 +663,14 @@
             visual.style.borderColor = "#ef4444";
             visual.classList.add('scale-110');
             emoji.innerText = "💔";
-            status.innerText = "면역 해제";
+            status.innerText = "무적 해제";
             status.classList.add('text-red-500', 'animate-pulse');
         } else {
             visual.style.backgroundColor = "#1e293b";
             visual.style.borderColor = "#334155";
             visual.classList.remove('scale-110');
             emoji.innerText = "🛡️";
-            status.innerText = "면역";
+            status.innerText = "무적";
             status.classList.remove('text-red-500', 'animate-pulse');
         }
     }
