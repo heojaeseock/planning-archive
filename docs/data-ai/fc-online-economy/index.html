@@ -248,7 +248,7 @@ html { scroll-behavior: smooth; }
             <div class="bg-white rounded-2xl border border-slate-200 p-8 md:p-10">
                 <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-6">이적시장 구조</h2>
                 <p class="text-slate-600 leading-relaxed mb-4 max-w-[46em] bal-t">
-                    선수 카드를 유저끼리 사고파는 이적시장이 게임 안에 있고, 화폐는 BP입니다. <br class="hidden md:block">최상위 시즌이 나오면 기존 대장급 시세가 하한가로 내려앉고 <strong>매도가 막혀 스쿼드를 못&nbsp;바꿉니다.</strong> <br class="hidden md:block">이&nbsp;문서에서는 팔리지 않고 묶인 선수 카드를 <strong>묶인 매물</strong>이라 부릅니다.
+                    선수 카드를 유저끼리 사고파는 이적시장이 게임 안에 있고, 화폐는 BP입니다. <br class="hidden md:block">최상위 시즌이 나오면 기존 대장급 시세가 하한가로 내려앉고 <strong>매도가 막혀 스쿼드를 못&nbsp;바꿉니다.</strong> <br class="hidden md:block">이&nbsp;상태를 귀속이라 부릅니다.
                 </p>
                 <p class="mt-6 inline-flex items-center gap-1.5 text-xs font-bold bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full border border-slate-200"><span>📌</span><span>데이터 기준: 2024년 1월 25일 24TOTY&#8288;(올해의 팀 선수 카드) 출시 시점 · 이후 시즌은 반영돼 있지 않습니다.</span></p>
             </div>
@@ -279,7 +279,7 @@ html { scroll-behavior: smooth; }
                 <!-- Step 2 -->
                 <div class="card border-t-4 border-emerald-400">
                     <span class="step-pill text-emerald-600 bg-emerald-50">단계 02. 출시 직후</span>
-                    <h3 class="font-bold text-2xl mb-4 fc-green">구&nbsp;시즌 시세 폭락 및&nbsp;매물 묶임 리스크</h3>
+                    <h3 class="font-bold text-2xl mb-4 fc-green">구&nbsp;시즌 시세 폭락 및&nbsp;귀속 리스크</h3>
                     <p class="desc-text bal">
                         24TOTY 출시와 동시에 기존 대장급인 23TOTY 및&nbsp;아이콘 매물들이 하한가에 매몰되는 현상이 나타납니다.
                     </p>
@@ -301,9 +301,9 @@ html { scroll-behavior: smooth; }
             </div>
 
             <div class="p-10 rounded-3xl bg-slate-50 border-l-[12px] border-emerald-400 shadow-sm">
-                <h4 class="font-bold text-2xl mb-6 text-slate-800 italic">라이브 운영 관점에서 본 묶인 매물의 위험성</h4>
+                <h4 class="font-bold text-2xl mb-6 text-slate-800 italic">라이브 운영 관점에서 본 귀속 매물의 위험성</h4>
                 <p class="text-slate-700 leading-loose text-lg max-w-[46em] bal">
-                    팔아서 다시&nbsp;팀을 짜는&nbsp;것이 이&nbsp;게임의 재미인데, 매물이 묶이면 그&nbsp;고리가 멈춥니다. <br class="hidden md:block">시세 문제가 아니라 <strong>장기 잔존율의 문제</strong>입니다.
+                    팔아서 다시&nbsp;팀을 짜는&nbsp;것이 이&nbsp;게임의 재미인데, 귀속이 걸리면 그&nbsp;고리가 멈춥니다. <br class="hidden md:block">시세 문제가 아니라 <strong>장기 잔존율의 문제</strong>입니다.
                 </p>
             </div>
         </section>
@@ -331,9 +331,9 @@ html { scroll-behavior: smooth; }
                 </div>
                 <!-- Chart 2 -->
                 <div class="card">
-                    <h3 class="font-bold text-xl text-gray-700 mb-8 italic">묶인 매물 지수와 무소과금 유저 잔존율</h3>
+                    <h3 class="font-bold text-xl text-gray-700 mb-8 italic">귀속 매물 지수와 무소과금 유저 잔존율</h3>
                     <div class="chart-wrapper">
-                        <canvas id="chartRetention" role="img" aria-label="꺾은선 차트. 항목 출시 전, 출시 주, 1주 후, 2주 후, 4주 후. 계열 묶인 매물 적체 지수, 무소과금 유저 잔존율 (%)"></canvas>
+                        <canvas id="chartRetention" role="img" aria-label="꺾은선 차트. 항목 출시 전, 출시 주, 1주 후, 2주 후, 4주 후. 계열 귀속 매물 적체 지수, 무소과금 유저 잔존율 (%)"></canvas>
                     </div>
                     <div class="source-box">
                         <p class="font-bold mb-3 text-slate-800 underline decoration-slate-300 decoration-2 underline-offset-4">산출 근거 및&nbsp;데이터 출처</p>
@@ -361,7 +361,7 @@ html { scroll-behavior: smooth; }
                     실시간으로 하한가 적체량이 임계치를 넘는 특정 시즌을 찾아 <br class="hidden md:block">그&nbsp;매물을 에이전트 필수 재료로 지정합니다. <br class="hidden md:block">에이전트를 진행할&nbsp;때는 일정량의 BP 수수료를 함께 소모시킵니다.
                 </p>
                         <p class="text-gray-600 text-[16px] leading-relaxed bal-m">
-                    묶인 매물을 회수하면서 남는 통화를 함께 태워, <br class="hidden md:block">BP 가치가 떨어지는&nbsp;것도 늦춥니다.
+                    귀속 매물을 회수하면서 남는 통화를 함께 태워, <br class="hidden md:block">BP 가치가 떨어지는&nbsp;것도 늦춥니다.
                 </p>
                     </div>
                     <div style="margin-top:auto" class="bg-emerald-50 p-6 rounded-2xl font-bold text-emerald-700 text-center border border-emerald-100">
@@ -482,7 +482,7 @@ html { scroll-behavior: smooth; }
                             </div>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed mt-5 max-w-[46em]">
-                    소각이 유입에 미치지 못하면 속도만 늦춥니다. <br class="hidden md:block">그래서 이&nbsp;전략의 주 효과는 <strong>묶인 매물 해소</strong>이고 소각은 부수 효과입니다. <br class="hidden md:block">방어까지 노린다면 수수료율을 유입량에 연동해야 합니다.
+                    소각이 유입에 미치지 못하면 속도만 늦춥니다. <br class="hidden md:block">그래서 이&nbsp;전략의 주 효과는 <strong>귀속 해소</strong>이고 소각은 부수 효과입니다. <br class="hidden md:block">방어까지 노린다면 수수료율을 유입량에 연동해야 합니다.
                 </p>
                     </div>
                 </div>
@@ -638,7 +638,7 @@ html { scroll-behavior: smooth; }
                 data: {
                     labels: ['출시 전', '출시 주', '1주 후', '2주 후', '4주 후'],
                     datasets: [{
-                        label: '묶인 매물 적체 지수',
+                        label: '귀속 매물 적체 지수',
                         data: [10, 55, 95, 118, 105],
                         borderColor: '#1f2937',
                         backgroundColor: 'rgba(31, 41, 55, 0.05)',
